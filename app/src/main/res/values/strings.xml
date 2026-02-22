@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My ToDoList</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="app_logo">App Logo</string>
+    <string name="next">NEXT</string>
+    <string name="what_needs_to_be_done">What needs to be done?</string>
+    <string name="due_date">Due Date</string>
+    <string name="no_date_set">No date set</string>
+    <string name="pick_date">Pick Date</string>
+    <string name="save_task">Save Task</string>
+</resources>
