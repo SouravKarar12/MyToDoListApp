@@ -96,6 +96,7 @@ class AuthenticationFragment : Fragment(R.layout.fragment_authentication) {
                         val bytes = pin.toByteArray()
                         val md = MessageDigest.getInstance("SHA-256")
                         val digest = md.digest(bytes)
-                        return digest.fold("") { str, it -> str + "%02x".format(it) }
+                        return digest.joinToString("") { "%02x".format(it) }
+                       // return digest.fold("") { str, it -> str + "%02x".format(it) }
             }
 }
